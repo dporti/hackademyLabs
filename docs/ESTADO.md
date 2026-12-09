@@ -341,7 +341,9 @@ Migraciones 7–9 aplicadas y verificadas (2026-10-11). **Bloqueo:** la cuenta d
     character after JSON» en todas las páginas). Solución: borrar `.next` y reiniciar `npm run dev`.
   - Usuarios de prueba visuales: `test.visual.f7alumna`, `test.visual.f7tutor`, `test.visual.f7mentora`
     (@tutor247.dev, contraseña de los demás usuarios de prueba) con Mapa, tutor asignado y una reserva.
-- **Cambio de marca a bitabit Academy** · 2026-12-10. «Checkpoint Academy» → «bitabit Academy» (y «Checkpoint» →
+- **Next.js 16.4.0 → 16.5.1** (aviso de seguridad) · 2026-12-10 · `6abad7c`. Lint + build OK. `npm audit` sigue
+  marcando dependencias transitivas (undici, body-parser, cross-spawn…): revisar aparte.
+- **Cambio de marca a bitabit Academy** · 2026-12-10 · `c9d692f`. «Checkpoint Academy» → «bitabit Academy» (y «Checkpoint» →
   «bitabit») en textos es/ca, logo, metadatos/SEO, imágenes Open Graph, manifest PWA, página sin conexión
   (caché del SW renombrada), prompt de Bit, CLAUDE.md y DISENO.md. Sin tocar: maquetas `docs/diseno/pantallas/`,
   comentarios de migraciones ya aplicadas e historial de este documento. Pendiente de David: dominio, logo propio.
