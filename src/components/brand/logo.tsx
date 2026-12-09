@@ -1,7 +1,7 @@
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-// Logo de Checkpoint Academy: ✓ en cuadrado cian + «Checkpoint» con punto magenta
+// Logo de bitabit Academy: ✓ en cuadrado cian + «bitabit» con punto magenta
 // + «ACADEMY» en mono. El nombre es la marca: no se traduce.
 // `responsive`: en pantallas muy estrechas (< 380 px) solo se ve el icono.
 export function Logo({
@@ -24,13 +24,13 @@ export function Logo({
       {!compact && (
         <span className={cn("flex-col leading-none", responsive ? "hidden min-[380px]:flex" : "flex")}>
           <span className="font-heading text-[22px] font-bold tracking-[-0.5px]">
-            Checkpoint<span className="text-[#ff3dcb]">.</span>
+            bitabit<span className="text-[#ff3dcb]">.</span>
           </span>
           <span className="mt-1 font-mono text-[10px] tracking-[3px] text-label">ACADEMY</span>
         </span>
       )}
       {(compact || responsive) && (
-        <span className={cn("sr-only", responsive && "min-[380px]:hidden")}>Checkpoint Academy</span>
+        <span className={cn("sr-only", responsive && "min-[380px]:hidden")}>bitabit Academy</span>
       )}
     </span>
   );

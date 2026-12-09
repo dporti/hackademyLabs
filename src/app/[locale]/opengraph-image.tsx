@@ -6,7 +6,7 @@ import { OgCard, OG_SIZE } from "@/components/seo/og-card";
 // la suya (fichas de módulo). Textos por idioma.
 export const size = OG_SIZE;
 export const contentType = "image/png";
-export const alt = "Checkpoint Academy — FP de Informática";
+export const alt = "bitabit Academy — FP de Informática";
 
 export default async function Image({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

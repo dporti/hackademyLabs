@@ -13,7 +13,7 @@
   --font-heading: var(--font-space-grotesk);
   --font-display: var(--font-space-grotesk);
 
-  /* Tokens de marca Checkpoint Academy */
+  /* Tokens de marca bitabit Academy */
   --color-surface-2: var(--surface-2);
   --color-accent-pass: var(--accent-pass);
   --color-secondary-text: var(--secondary-text);
@@ -77,7 +77,7 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* ═══════════════════ Tema de marca Checkpoint Academy ═══════════════════
+/* ═══════════════════ Tema de marca bitabit Academy ═══════════════════
    Tema oscuro único (DISENO.md §4). Se aplica en :root (portales, overscroll) y en
    data-theme="student" (body). Dos productos, dos colores:
    - cian   (--primary)   = Aprueba tu módulo

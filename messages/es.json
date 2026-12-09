@@ -1,11 +1,11 @@
 {
   "common": {
-    "appName": "Checkpoint Academy",
+    "appName": "bitabit Academy",
     "tagline": "No te damos clases. Te sacamos el módulo.",
     "killer": "Módulo con más suspensos",
     "viewModule": "Ver módulo",
     "viewProfile": "Ver perfil",
-    "metaTitle": "Aprueba tu módulo de FP de Informática | Checkpoint Academy",
+    "metaTitle": "Aprueba tu módulo de FP de Informática | bitabit Academy",
     "metaDescription": "Aprueba tu módulo de FP de Informática (SMX, ASIR, DAM, DAW): diagnóstico gratis, mentores verificados y un plan hasta el examen. O Tutor247 todo el curso.",
     "comingSoon": "Próximamente",
     "example": "Ejemplo",
@@ -13,7 +13,7 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "La revolución de las clases online · FP Informática",
+      "eyebrow": "0 bugs. 1 aprobado. · FP Informática",
       "title": "Aprende con IA. Demuéstralo sin ella.",
       "text": "No te prohibimos la IA: te enseñamos a usarla a tu favor. Mentores que son profesores de FP, una IA que te hace pensar y simulacros donde demuestras que lo sabes hacer tú. Para SMX, ASIX, DAM y DAW.",
       "searchLabel": "¿Qué módulo te preocupa?",
@@ -82,8 +82,8 @@
       "title1": "La IA te lo hace todo.",
       "title2": "Y luego llega el examen.",
       "text": "En FP informática se suspende por no saber hacerlo solo, no por falta de horas de clase.",
-      "without": "Sin Checkpoint",
-      "with": "Con Checkpoint",
+      "without": "Sin bitabit",
+      "with": "Con bitabit",
       "w1": "Copias la práctica con ChatGPT y en el examen te quedas en blanco",
       "w2": "Clases sueltas sin saber qué entra en el examen",
       "w3": "Te enteras de que vas mal cuando ya tienes la nota",
@@ -310,7 +310,7 @@
     "founder": {
       "label": "Quién hay detrás",
       "title": "Lo creó un profesor de FP que lleva 18 años viendo suspender por lo mismo",
-      "quote": "He dado Programación, Bases de datos, web y redes en SMX, ASIX, DAM y DAW, en presencial y a distancia. Los alumnos no suspenden por falta de clases: suspenden porque nadie comprueba que lo saben hacer solos, y porque estudiando online es muy fácil quedarse atrás. Checkpoint existe para eso.",
+      "quote": "He dado Programación, Bases de datos, web y redes en SMX, ASIX, DAM y DAW, en presencial y a distancia. Los alumnos no suspenden por falta de clases: suspenden porque nadie comprueba que lo saben hacer solos, y porque estudiando online es muy fácil quedarse atrás. bitabit existe para eso.",
       "name": "David Porti Pujal",
       "role": "Fundador · Profesor de FP Informática"
     },
@@ -820,7 +820,7 @@
       },
       "q2": {
         "q": "¿Y si mi hijo ya es mayor de edad?",
-        "a": "Puede usar Checkpoint Academy igual, pero es él quien decide qué informes se comparten con vosotros. Sin su consentimiento, no compartimos nada."
+        "a": "Puede usar bitabit Academy igual, pero es él quien decide qué informes se comparten con vosotros. Sin su consentimiento, no compartimos nada."
       },
       "q3": {
         "q": "¿Le hacéis los trabajos?",
@@ -857,7 +857,7 @@
     "linkHelp": "El vínculo lo confirma tu hijo desde su cuenta: así sabe en todo momento qué compartimos con vosotros.",
     "codeAria": "Código de invitación",
     "codeExpires": "Válido hasta el {date}. Un solo uso.",
-    "step1": "Pídele que entre en Checkpoint Academy con su cuenta de alumno (si no la tiene, que se registre como alumno).",
+    "step1": "Pídele que entre en bitabit Academy con su cuenta de alumno (si no la tiene, que se registre como alumno).",
     "step2": "En su panel, en «Familia», que escriba este código.",
     "step3": "Si es mayor de edad, decidirá si comparte su progreso con vosotros.",
     "createCode": "Generar código",
@@ -879,7 +879,7 @@
   },
   "studentFamily": {
     "title": "Familia",
-    "notLinked": "Si tu familia te acompaña en Checkpoint Academy, te habrá dado un código. Escríbelo aquí para vincular vuestras cuentas.",
+    "notLinked": "Si tu familia te acompaña en bitabit Academy, te habrá dado un código. Escríbelo aquí para vincular vuestras cuentas.",
     "codeLabel": "Código de tu familia",
     "shareConsent": "Acepto compartir mi progreso con mi familia (puedo retirarlo cuando quiera).",
     "whatIsShared": "Tu familia verá: módulos que preparas, fechas de examen, saldo de créditos e informes semanales. Nunca tus mensajes ni tus dudas.",
@@ -1063,7 +1063,7 @@
     "metaTitle": "Hazte mentor de FP de informática",
     "metaDescription": "Enseña el módulo que dominas. Alumnos sin buscarlos, cobro garantizado y una IA que te quita el trabajo repetitivo.",
     "heroTitle": "Enseña el módulo que dominas. Nosotros te traemos los alumnos.",
-    "heroSubtitle": "Si eres docente de FP, desarrollador o sysadmin y dominas un módulo, en Checkpoint Academy solo te ocupas de enseñar. La captación, los cobros y el papeleo son cosa nuestra.",
+    "heroSubtitle": "Si eres docente de FP, desarrollador o sysadmin y dominas un módulo, en bitabit Academy solo te ocupas de enseñar. La captación, los cobros y el papeleo son cosa nuestra.",
     "cta": "Quiero ser mentor",
     "ctaNote": "Registrarte es gratis. Tu perfil se publica cuando lo verificamos.",
     "whyTitle": "Por qué enseñar con nosotros",
@@ -1393,7 +1393,7 @@
     "toPricing": "Ver precios y packs"
   },
   "footer": {
-    "brandLine": "Checkpoint Academy — Aprende con IA. Demuéstralo sin ella.",
+    "brandLine": "bitabit Academy — 0 bugs. 1 aprobado. Aprende con IA, demuéstralo sin ella.",
     "ethics": "No hacemos tus prácticas. Te enseñamos a hacerlas.",
     "product": "Producto",
     "help": "Ayuda",
@@ -1402,7 +1402,7 @@
     "families": "Familias",
     "becomeMentor": "Hazte mentor",
     "cancellation": "Política de cancelación",
-    "rights": "© Checkpoint Academy",
+    "rights": "© bitabit Academy",
     "legalAria": "Información legal",
     "legalNotice": "Aviso legal",
     "privacy": "Privacidad",
@@ -1965,7 +1965,7 @@
   "contacto": {
     "call": "Llamar al {phone}",
     "whatsapp": "Escribir por WhatsApp",
-    "note": "Atención a familias y alumnos. Este contacto es solo de Checkpoint Academy: las clases y dudas con mentores van siempre por la plataforma.",
+    "note": "Atención a familias y alumnos. Este contacto es solo de bitabit Academy: las clases y dudas con mentores van siempre por la plataforma.",
     "footer": "Contacto"
   },
   "bit": {
@@ -1973,7 +1973,7 @@
     "title": "Bit · asistente IA",
     "subtitle": "Soy una IA. Para algo serio, te paso con una persona.",
     "close": "Cerrar el chat",
-    "welcome": "¡Hola! Soy Bit, la IA de Checkpoint Academy. Puedo explicarte algo de tu módulo (Java, SQL, redes…) o contarte cómo te ayudamos. No hago prácticas ni exámenes, pero te ayudo a entenderlos.",
+    "welcome": "¡Hola! Soy Bit, la IA de bitabit Academy. Puedo explicarte algo de tu módulo (Java, SQL, redes…) o contarte cómo te ayudamos. No hago prácticas ni exámenes, pero te ayudo a entenderlos.",
     "suggestions": {
       "s1": "No entiendo los JOIN en SQL",
       "s2": "¿Cómo funciona Tutor247 para mi hijo?",
@@ -2011,7 +2011,7 @@
     "phonePh": "6XX XXX XXX",
     "when": "¿Cuándo os va mejor que llamemos? (opcional)",
     "whenPh": "Ej.: tardes a partir de las 18:00",
-    "consent": "Acepto que Checkpoint Academy use estos datos solo para responderme.",
+    "consent": "Acepto que bitabit Academy use estos datos solo para responderme.",
     "minorNote": "Si tienes menos de 14 años, pide a tu familia que nos escriba.",
     "sending": "Enviando…",
     "submit": {
@@ -2429,7 +2429,7 @@
     "help": "Cuando tu compañero se registre con tu enlace y compre su primer pack, os llegan 20 créditos a cada uno.",
     "copy": "Copiar enlace",
     "copied": "¡Copiado!",
-    "whatsappText": "Me estoy preparando el módulo con Checkpoint Academy. Si te registras con mi enlace, cuando compres tu primer pack nos regalan 20 créditos a cada uno: {url}",
+    "whatsappText": "Me estoy preparando el módulo con bitabit Academy. Si te registras con mi enlace, cuando compres tu primer pack nos regalan 20 créditos a cada uno: {url}",
     "someone": "Un compañero",
     "rewarded": "+20 cr",
     "pending": "Registrado · aún no ha comprado",
@@ -2587,7 +2587,7 @@
     },
     "fit": "Avísame solo si su horario coincide con mi disponibilidad.",
     "fitLink": "Marcar disponibilidad",
-    "consent": "Acepto que Checkpoint Academy guarde mi email solo para avisarme de este módulo. Puedo pedir que lo borréis cuando quiera.",
+    "consent": "Acepto que bitabit Academy guarde mi email solo para avisarme de este módulo. Puedo pedir que lo borréis cuando quiera.",
     "age": "Tengo 14 años o más (si no, pídeselo a tu familia).",
     "submit": "Avísame",
     "sending": "Guardando…",
@@ -2740,19 +2740,19 @@
     "pendingNotice": "Faltan por completar algunos datos del titular (marcados como [pendiente]). Se publicarán antes de abrir el servicio al público.",
     "avisoLegal": {
       "title": "Aviso legal",
-      "intro": "Quién está detrás de Checkpoint Academy y las condiciones generales para usar esta web.",
+      "intro": "Quién está detrás de bitabit Academy y las condiciones generales para usar esta web.",
       "sections": [
         {
           "h": "Titular de la web",
           "p": [
-            "En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información (LSSI), te informamos de que esta web y la marca Checkpoint Academy (con su producto Tutor247) son de {titular}, con NIF {nif} y domicilio en {domicilio}.",
+            "En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información (LSSI), te informamos de que esta web y la marca bitabit Academy (con su producto Tutor247) son de {titular}, con NIF {nif} y domicilio en {domicilio}.",
             "Contacto: {email} · teléfono {telefono}. Datos registrales: {registro}."
           ]
         },
         {
           "h": "Para qué sirve esta web",
           "p": [
-            "Checkpoint Academy ayuda a alumnos de Formación Profesional de informática (SMX, ASIR/ASIX, DAM y DAW) a preparar y aprobar sus módulos: diagnóstico por resultados de aprendizaje, plan de estudio, mentores verificados y, en Tutor247, acompañamiento durante todo el curso.",
+            "bitabit Academy ayuda a alumnos de Formación Profesional de informática (SMX, ASIR/ASIX, DAM y DAW) a preparar y aprobar sus módulos: diagnóstico por resultados de aprendizaje, plan de estudio, mentores verificados y, en Tutor247, acompañamiento durante todo el curso.",
             "El uso de las funciones con cuenta (panel, créditos, sesiones, tickets…) se rige además por las Condiciones de uso."
           ]
         },
@@ -2766,7 +2766,7 @@
         {
           "h": "Propiedad intelectual",
           "p": [
-            "El diseño, los textos propios, la marca, el logotipo y el software de Checkpoint Academy son de su titular o se usan con licencia. No puedes copiarlos ni distribuirlos sin permiso.",
+            "El diseño, los textos propios, la marca, el logotipo y el software de bitabit Academy son de su titular o se usan con licencia. No puedes copiarlos ni distribuirlos sin permiso.",
             "Los códigos, nombres y resultados de aprendizaje de los módulos y ciclos son de los currículos oficiales publicados por las administraciones educativas; los usamos solo para identificarlos."
           ]
         },
@@ -2827,7 +2827,7 @@
         {
           "h": "Menores",
           "p": [
-            "Si tienes menos de 14 años, necesitas el consentimiento de tu madre, padre o tutor legal para usar Checkpoint Academy. En el Modo Familia es la familia quien lo gestiona.",
+            "Si tienes menos de 14 años, necesitas el consentimiento de tu madre, padre o tutor legal para usar bitabit Academy. En el Modo Familia es la familia quien lo gestiona.",
             "Si tienes 14 años o más puedes darlo tú. Si eres mayor de edad, tú decides qué se comparte con tu familia; por defecto, nada."
           ]
         },
@@ -2902,7 +2902,7 @@
         {
           "h": "El servicio",
           "p": [
-            "Checkpoint Academy, de {titular}, es una plataforma para preparar módulos de FP de informática: diagnóstico, plan de estudio, dudas por ticket, sesiones con mentores verificados, aula online y, en Tutor247, un tutor de referencia que acompaña al alumno durante el curso. Algunas funciones se marcan como «Próximamente» hasta que estén disponibles."
+            "bitabit Academy, de {titular}, es una plataforma para preparar módulos de FP de informática: diagnóstico, plan de estudio, dudas por ticket, sesiones con mentores verificados, aula online y, en Tutor247, un tutor de referencia que acompaña al alumno durante el curso. Algunas funciones se marcan como «Próximamente» hasta que estén disponibles."
           ]
         },
         {

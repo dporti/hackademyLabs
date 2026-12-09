@@ -1,7 +1,7 @@
-# Estado del proyecto — Tutor247
+# Estado del proyecto — bitabit Academy (+ Tutor247)
 
 > Documento vivo. Se actualiza al cerrar cada tarea o fase.
-> Última actualización: 2026-10-12.
+> Última actualización: 2026-12-10.
 
 ## 1. Resumen
 Tutor247 es una plataforma web de FP de informática (SMX, ASIR/ASIX, DAM, DAW) que
@@ -341,6 +341,15 @@ Migraciones 7–9 aplicadas y verificadas (2026-10-11). **Bloqueo:** la cuenta d
     character after JSON» en todas las páginas). Solución: borrar `.next` y reiniciar `npm run dev`.
   - Usuarios de prueba visuales: `test.visual.f7alumna`, `test.visual.f7tutor`, `test.visual.f7mentora`
     (@tutor247.dev, contraseña de los demás usuarios de prueba) con Mapa, tutor asignado y una reserva.
+- **Cambio de marca a bitabit Academy** · 2026-12-10. «Checkpoint Academy» → «bitabit Academy» (y «Checkpoint» →
+  «bitabit») en textos es/ca, logo, metadatos/SEO, imágenes Open Graph, manifest PWA, página sin conexión
+  (caché del SW renombrada), prompt de Bit, CLAUDE.md y DISENO.md. Sin tocar: maquetas `docs/diseno/pantallas/`,
+  comentarios de migraciones ya aplicadas e historial de este documento. Pendiente de David: dominio, logo propio.
+  Eslogan combinado: «0 bugs. 1 aprobado.» en el eyebrow de la portada y en el pie («bitabit Academy — 0 bugs.
+  1 aprobado. Aprende con IA, demuéstralo sin ella.»); el titular «Aprende con IA. Demuéstralo sin ella.» se queda.
+  Guía de marca nueva en `brand-bitabit-academy.md` (raíz): de ella solo se aplican nombre y eslogan; su paleta clara
+  navy/verde NO (decisión de David: se mantiene el tema oscuro cian/magenta). Sus ficheros de logo (SVG, favicon,
+  `tokens.css`) no están en el repo.
 - **Repo publicado** en https://github.com/dporti/hackademyLabs (rama `main`); último push
   2026-10-12 (agenda y emparejamiento, fases A–D, incluidas).
 
@@ -567,8 +576,13 @@ Migraciones 7–9 aplicadas y verificadas (2026-10-11). **Bloqueo:** la cuenta d
   para las partes) hasta tener aula integrada · 2026-10-08.
 - **Diseño: `docs/diseno/` es la referencia visual y `DISENO.md` manda en el aspecto** (datos,
   lógica, seguridad e i18n siguen CLAUDE.md) · sustituye a "HUD Terminal (opción A)" · 2026-10-09.
-- **Marca: Checkpoint Academy**, con **Tutor247** como segundo producto; `hackademyLabs` solo
+- ~~**Marca: Checkpoint Academy**~~ (sustituida 2026-12-10), con **Tutor247** como segundo producto; `hackademyLabs` solo
   nombre del repo · decidido por el usuario · 2026-10-09.
+- **Marca: bitabit Academy** (sustituye a Checkpoint Academy; se escribe `bitabit` en minúsculas y junto, «bit a
+  bit» en texto corrido), eslogan «0 bugs. 1 aprobado.» combinado con «Aprende con IA. Demuéstralo sin ella.»; se
+  mantiene el tema oscuro cian/magenta y las fuentes (NO la paleta clara de la guía) · decidido por David · 2026-12-10.
+- **Tutor247: David respondió «no» a si sigue como producto propio** · 2026-12-10 · pendiente de concretar qué
+  implica (¿se integra en bitabit Academy con otro nombre?); de momento el código sigue con Tutor247.
 - **Colores: cian `#2EF2FF` = Aprueba tu módulo** (primario); **magenta `#FF3DCB` = Tutor247**
   (sustituye al violeta); verde `#7CFF5B` solo aprobado · 2026-10-09.
 - **Tema oscuro único**: se elimina el tema claro `family`; landing y panel de familia en

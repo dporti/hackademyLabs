@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
     // Search Console (opcional): código de verificación por variable de entorno.
     ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } } : {}),
     // PWA (fase 9): instalable en el móvil (manifest en app/manifest.ts).
-    appleWebApp: { capable: true, title: "Checkpoint", statusBarStyle: "black-translucent" },
+    appleWebApp: { capable: true, title: "bitabit", statusBarStyle: "black-translucent" },
     icons: { icon: "/icons/icon.svg", apple: "/icons/apple-touch-icon.png" },
   };
 }

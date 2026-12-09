@@ -52,7 +52,7 @@ export function OgCard({
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 26 }}>
         <div style={{ display: "flex", fontWeight: 700 }}>
-          <span>Checkpoint</span>
+          <span>bitabit</span>
           <span style={{ color: "#2EF2FF", marginLeft: 8 }}>Academy</span>
         </div>
         <div style={{ display: "flex", color: "#a9b1c6" }}>{footer}</div>

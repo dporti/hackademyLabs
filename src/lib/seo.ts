@@ -11,7 +11,7 @@ export const SITE_URL = (
   "http://localhost:3000"
 ).replace(/\/$/, "");
 
-export const SITE_NAME = "Checkpoint Academy";
+export const SITE_NAME = "bitabit Academy";
 
 // Indexable solo en producción: los previews de Vercel no deben salir en Google.
 // SITE_NOINDEX=1 bloquea también producción (antes del lanzamiento; quitarla ese día).

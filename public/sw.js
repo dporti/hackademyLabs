@@ -1,7 +1,7 @@
-// Service worker de Checkpoint Academy (PWA, fase 9). Mínimo a propósito: las páginas
+// Service worker de bitabit Academy (PWA, fase 9). Mínimo a propósito: las páginas
 // son personales (panel con sesión), así que NO se cachean. Solo se guarda una página
 // sin conexión y se muestra cuando una navegación falla por red.
-const CACHE = "checkpoint-offline-v1";
+const CACHE = "bitabit-offline-v1";
 const OFFLINE = "/offline.html";
 
 self.addEventListener("install", (event) => {

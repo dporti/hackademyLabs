@@ -1,6 +1,6 @@
 import { Check, X } from "lucide-react";
 
-// Antes / después: lo que pasa sin Checkpoint (✕, SOS) frente a con Checkpoint (✓, cian).
+// Antes / después: lo que pasa sin bitabit (✕, SOS) frente a con bitabit (✓, cian).
 export function BeforeAfter({
   withoutLabel,
   withLabel,

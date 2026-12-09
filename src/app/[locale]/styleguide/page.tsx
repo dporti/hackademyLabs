@@ -67,7 +67,7 @@ export default async function StyleguidePage({ params }: PageProps<"/[locale]/st
         <Logo />
         <h1 className="font-heading text-4xl font-bold tracking-tight">Styleguide</h1>
         <p className="max-w-2xl text-muted-foreground">
-          Checkpoint Academy · tema oscuro único. Cian = Aprueba tu módulo · magenta = Tutor247 ·
+          bitabit Academy · tema oscuro único. Cian = Aprueba tu módulo · magenta = Tutor247 ·
           verde solo para aprobado. Referencia completa en <code>docs/diseno/DISENO.md</code>.
         </p>
       </div>

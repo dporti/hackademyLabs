@@ -6,7 +6,7 @@ import { getModuloByCode } from "@/lib/catalog";
 // Imagen al compartir una ficha de módulo: código grande + nombre + ciclos.
 export const size = OG_SIZE;
 export const contentType = "image/png";
-export const alt = "Checkpoint Academy — módulo de FP de Informática";
+export const alt = "bitabit Academy — módulo de FP de Informática";
 
 export default async function Image({ params }: { params: Promise<{ locale: string; code: string }> }) {
   const { locale, code } = await params;

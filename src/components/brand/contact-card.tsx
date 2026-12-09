@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 import { Mail, MessageCircle, Phone } from "lucide-react";
 import { CONTACTO } from "@/lib/contacto";
 
-// Tarjeta de contacto con Checkpoint Academy (teléfono, WhatsApp y, si está
+// Tarjeta de contacto con bitabit Academy (teléfono, WhatsApp y, si está
 // configurado, email). Para familias que prefieren hablar con una persona.
 export function ContactCard({ title, text }: { title: string; text: string }) {
   const t = useTranslations("contacto");

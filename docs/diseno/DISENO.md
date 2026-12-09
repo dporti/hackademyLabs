@@ -1,4 +1,4 @@
-# Diseño Checkpoint Academy — referencia para el proyecto
+# Diseño bitabit Academy — referencia para el proyecto
 
 > Creado el 2026-10-09 a partir del mockup del lienzo «Checkpoint Academy — Mockup».
 > Este documento y la carpeta `pantallas/` son la **referencia visual**. Los datos, la lógica,
@@ -20,7 +20,7 @@
 
 | # | Decisión | Decidido |
 |---|---|---|
-| 1 | Marca | **Checkpoint Academy**, con **Tutor247** como segundo producto. `hackademyLabs` queda solo como nombre del repositorio. |
+| 1 | Marca | **bitabit Academy** (renombrada desde Checkpoint Academy el 2026-12-10; las pantallas del mockup siguen con el nombre antiguo), con **Tutor247** como segundo producto. `hackademyLabs` queda solo como nombre del repositorio. |
 | 2 | Colores | **Cian `#2EF2FF`** = Aprueba tu módulo (primario). **Magenta `#FF3DCB`** = Tutor247 (sustituye al violeta). |
 | 3 | Familias | **Todo oscuro**: desaparece el tema claro `family`; landing y panel de familia en el tema oscuro, con magenta como acento. Vigilar contraste AA. |
 | 4 | Fuentes | **Space Grotesk** títulos · **Inter** texto y paneles · **JetBrains Mono** códigos, RA, cifras y etiquetas. |
@@ -70,7 +70,7 @@ El Mapa es orientativo, no una nota oficial (decirlo en la UI).
 ## 5. Componentes
 
 Nuevos en `src/components/brand/`:
-`Logo` (✓ en cuadrado cian + «Checkpoint.» con punto magenta + «ACADEMY» en mono) ·
+`Logo` (✓ en cuadrado cian + «bitabit.» con punto magenta + «ACADEMY» en mono) ·
 `SectionLabel` («01 — TEXTO» en mono, cian o magenta) · `ModelCard` · `ComparisonTable` ·
 `PathFinder` (cliente) · `Faq` (cliente, acordeón accesible) · `FounderBlock` · `TrustStrip` ·
 `BeforeAfter` · `AppShell` (barra lateral por rol: alumno, mentor, tutor, familia, admin).

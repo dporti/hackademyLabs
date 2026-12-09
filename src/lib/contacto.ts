@@ -1,4 +1,4 @@
-// Datos de contacto de Checkpoint Academy (atención a familias y alumnos), en un solo
+// Datos de contacto de bitabit Academy (atención a familias y alumnos), en un solo
 // sitio. El email se configura con NEXT_PUBLIC_CONTACT_EMAIL (el dominio aún no está
 // decidido); si no hay, no se muestra. Nunca son datos de mentores (anti-bypass).
 export const CONTACTO = {

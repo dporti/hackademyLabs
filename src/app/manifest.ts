@@ -1,14 +1,14 @@
 import type { MetadataRoute } from "next";
 import { getTranslations } from "next-intl/server";
 
-// PWA (fase 9): Checkpoint Academy instalable en el móvil. Arranca en el panel; el
+// PWA (fase 9): bitabit Academy instalable en el móvil. Arranca en el panel; el
 // service worker (public/sw.js) solo da una página sin conexión, no cachea datos.
 // Nombre de marca: no se traduce. El manifest es uno solo: textos en el idioma por defecto.
 export default async function manifest(): Promise<MetadataRoute.Manifest> {
   const t = await getTranslations({ locale: "es", namespace: "pwa" });
   return {
-    name: "Checkpoint Academy",
-    short_name: "Checkpoint",
+    name: "bitabit Academy",
+    short_name: "bitabit",
     description: t("description"),
     start_url: "/panel",
     scope: "/",

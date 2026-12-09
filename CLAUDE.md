@@ -1,6 +1,6 @@
-# Checkpoint Academy (+ Tutor247) — Guía del proyecto (CLAUDE.md)
+# bitabit Academy (+ Tutor247) — Guía del proyecto (CLAUDE.md)
 
-Plataforma web de FP de informática (SMX, ASIR/ASIX, DAM, DAW). Marca **Checkpoint
+Plataforma web de FP de informática (SMX, ASIR/ASIX, DAM, DAW). Marca **bitabit
 Academy** con dos productos: **Aprueba tu módulo** y **Tutor247**. Modelo:
 **"No vendemos clases: te sacamos el módulo."** Catálogo por módulo oficial →
 plan → mentor → seguimiento hasta el examen.
@@ -81,14 +81,16 @@ Rutas: `/` = español (sin prefijo), `/ca` = catalán.
 - **Menores / consentimiento:** modo Familia para <18; compartir informes con la
   familia de un alumno mayor de edad requiere su consentimiento explícito.
 
-## Identidad visual (Checkpoint Academy)
+## Identidad visual (bitabit Academy)
 **Referencia visual: `docs/diseno/`.** `docs/diseno/DISENO.md` **manda en el aspecto**
 (marca, colores, tokens, componentes, composición de pantallas); `docs/diseno/pantallas/*.html`
 son la maqueta (no se copian tal cual: se reconstruyen con componentes, tokens e i18n).
 Datos, lógica, seguridad e i18n siguen este CLAUDE.md. Si chocan, preguntar a David.
 
 Decisiones de marca (cerradas 2026-10-09, DISENO.md §2):
-- **Marca: Checkpoint Academy**, con **Tutor247** como segundo producto. `hackademyLabs`
+- **Marca: bitabit Academy** (antes Checkpoint Academy; cambio 2026-12-10). Se escribe `bitabit`
+  en minúsculas y junto. Eslogan «0 bugs. 1 aprobado.». Guía: `brand-bitabit-academy.md`, pero
+  **su paleta clara navy/verde NO se aplica**: se mantiene el tema oscuro de abajo. Con **Tutor247** como segundo producto. `hackademyLabs`
   queda solo como nombre del repositorio.
 - **Dos modelos, dos colores**: **cian `#2EF2FF`** (`--primary`) = **Aprueba tu módulo**
   (créditos / Plan Módulo); **magenta `#FF3DCB`** (`--secondary`, sustituye al violeta) =
